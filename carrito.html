@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tu carrito · Sofía por Sofía Jaramillo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #2A2733; font-size: 16px; line-height: 1.6">
+
+<div style="background: #F7E1E3; text-align: center; padding: 10px 16px; font-size: 13px; letter-spacing: 0.04em">Envíos a toda Colombia · Bogotá en 1 día hábil</div>
+
+<header style="border-bottom: 1px solid #F1E9E2">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 84px">
+<nav class="nav" aria-label="Principal" style="display: flex; gap: 28px; font-size: 14px; flex: 1">
+<a href="granolas.html">Granolas</a><a href="index.html">Snacks</a><a href="index.html">Endulzantes</a><a href="index.html">Kits</a>
+</nav>
+<a href="index.html" aria-label="Sofía por Sofía Jaramillo, inicio" style="display: flex"><img src="img/logo.png" alt="Sofía por Sofía Jaramillo" style="width: 68px; height: 68px; object-fit: contain"></a>
+<div style="display: flex; align-items: center; justify-content: flex-end; gap: 4px; flex: 1">
+<a class="nav" href="index.html" style="font-size: 14px; margin-right: 16px">Nuestra historia</a>
+<button class="icon" aria-label="Buscar"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<a class="icon" href="carrito.html" aria-label="Carrito"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg><span style="position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; border-radius: 9px; background: #2A2733; color: #fff; font-size: 11px; line-height: 18px; text-align: center"><span data-cart-count>0</span></span></a>
+</div>
+</div>
+</header>
+
+
+<section class="wrap" style="padding-top: 48px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 32px">
+<h1 class="serif" style="font-size: clamp(40px, 5vw, 60px); line-height: 1.04">Tu carrito</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="background: #FBF5EE; border-radius: 16px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<span data-ship-msg></span>
+<div role="img" aria-label="Progreso hacia envío gratis" style="height: 6px; border-radius: 3px; background: #EADFD3; overflow: hidden"><div style="height: 6px; border-radius: 3px; background: #2A2733; width: 0" data-ship-bar></div></div>
+</div>
+
+<p data-empty hidden style="margin: 0; color: #55505C">Tu carrito está vacío. <a href="granolas.html" style="border-bottom: 1px solid #2A2733">Ver granolas</a></p>
+
+<div style="display: flex; flex-direction: column">
+<div data-cart-items></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px; background: #DCEAF3; border-radius: 24px; padding: 28px">
+<h2 class="serif" style="font-size: 28px">Va muy bien con tu pedido</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div data-extras style="display: contents"></div>
+</div>
+</div>
+</div>
+
+<aside aria-label="Resumen del pedido" style="flex: 1 1 320px; background: #FBF5EE; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box">
+<h2 class="serif" style="font-size: 28px">Resumen</h2>
+<div style="display: flex; justify-content: space-between"><span>Subtotal</span><span><span data-subtotal></span></span></div>
+<div style="display: flex; justify-content: space-between; color: #55505C"><span>Envío</span><span><span data-ship-cost></span></span></div>
+<div style="display: flex; justify-content: space-between; border-top: 1px solid #E8DFD7; padding-top: 16px; font-size: 20px"><span>Total</span><span><span data-subtotal></span></span></div>
+<button class="btn" data-checkout style="width: 100%">Finalizar compra</button>
+<p data-checkout-msg hidden style="margin: 0; font-size: 14px; text-align: center">Esto es un prototipo: aquí continúa el checkout de Shopify.</p>
+<p style="margin: 0; font-size: 13px; color: #55505C; text-align: center">Pago seguro con tarjeta crédito, débito o PSE.<br>Bogotá: 1 día hábil · Ciudades principales: 1 a 2 días.</p>
+<a href="granolas.html" style="font-size: 14px; text-align: center; min-height: 28px"><span style="border-bottom: 1px solid #2A2733">Seguir comprando</span></a>
+</aside>
+
+</div>
+</section>
+<footer style="background: #F7E1E3; padding: 32px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #45404F"><span>© 2026 Sofía Jaramillo Bakery S.A.S.</span><span>Envíos · Cambios y devoluciones · Contacto</span></div>
+<div class="wrap" style="font-size: 12px; color: #45404F; padding-top: 16px">Prototipo de diseño: datos de ejemplo y compra simulada. No es la tienda en producción.</div>
+</footer>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
